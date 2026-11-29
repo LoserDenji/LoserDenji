@@ -1,9 +1,9 @@
 {
- "key": "a9c4e86",
- "stars": 63,
+ "key": "f2296c09",
+ "stars": 65,
  "contributions": 533,
  "repos": 9,
- "followers": 5,
+ "followers": 6,
  "languages": [
   [
    "Rust",
@@ -129,7 +129,7 @@
    "url": "https://github.com/LoserDenji/Bitchord-Desktop-Revived",
    "text": "A fork of ytm-rs-https://github.com/grapedjuice/ytm-rs continuing with BitChord-PC-Continued-jackychan4891 adding support for windows, linux and mac os devices",
    "fork": false,
-   "stars": 62,
+   "stars": 64,
    "language": "Rust",
    "topics": [
     "bitchord",
@@ -171,7 +171,7 @@
    "url": "https://github.com/LoserDenji/Bitchord-Desktop-Revived",
    "text": "A fork of ytm-rs-https://github.com/grapedjuice/ytm-rs continuing with BitChord-PC-Continued-jackychan4891 adding support for windows, linux and mac os devices",
    "fork": false,
-   "stars": 62,
+   "stars": 64,
    "language": "Rust",
    "topics": [
     "bitchord",
