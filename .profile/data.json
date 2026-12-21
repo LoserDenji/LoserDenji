@@ -1,17 +1,17 @@
 {
- "key": "fb10abc5",
- "stars": 111,
- "contributions": 829,
- "repos": 9,
- "followers": 7,
+ "key": "5d3b333c",
+ "stars": 113,
+ "contributions": 834,
+ "repos": 10,
+ "followers": 8,
  "languages": [
   [
    "Rust",
-   5993488
+   6200192
   ],
   [
    "Fluent",
-   770389
+   771550
   ],
   [
    "TypeScript",
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 7,
     "day": 21,
     "today": true
    },
@@ -137,7 +137,7 @@
    "url": "https://github.com/LoserDenji/Bitchord-Desktop-Revived",
    "text": "A fork of ytm-rs-https://github.com/grapedjuice/ytm-rs continuing with BitChord-PC-Continued-jackychan4891 adding support for windows, linux and mac os devices",
    "fork": false,
-   "stars": 110,
+   "stars": 112,
    "language": "Rust",
    "topics": [
     "bitchord",
@@ -179,7 +179,7 @@
    "url": "https://github.com/LoserDenji/Bitchord-Desktop-Revived",
    "text": "A fork of ytm-rs-https://github.com/grapedjuice/ytm-rs continuing with BitChord-PC-Continued-jackychan4891 adding support for windows, linux and mac os devices",
    "fork": false,
-   "stars": 110,
+   "stars": 112,
    "language": "Rust",
    "topics": [
     "bitchord",
@@ -204,6 +204,15 @@
    "topics": [
     "caelestia"
    ]
+  },
+  {
+   "name": "BitChord-PC",
+   "url": "https://github.com/LoserDenji/BitChord-PC",
+   "text": "BitChord for PC - A modern YouTube music client with clean aesthetics inspired from Apple Music",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
   },
   {
    "name": "ytm-rs",
