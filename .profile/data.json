@@ -1,8 +1,8 @@
 {
- "key": "c80a0cb8",
+ "key": "11c6fe75",
  "stars": 122,
- "contributions": 1181,
- "repos": 10,
+ "contributions": 1182,
+ "repos": 11,
  "followers": 9,
  "languages": [
   [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 3,
+    "c": 4,
     "day": 27,
     "today": true
    },
@@ -200,6 +200,15 @@
    "topics": [
     "caelestia"
    ]
+  },
+  {
+   "name": "aeri-mobile",
+   "url": "https://github.com/LoserDenji/aeri-mobile",
+   "text": "Native YouTube Music app for Android, built in Kotlin and Jetpack Compose. Word-by-word lyrics, downloads, equalizer, casting, and pairing with Aeri on your computer. In alpha.",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
   },
   {
    "name": "BitChord-PC",
