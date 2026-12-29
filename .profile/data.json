@@ -1,8 +1,8 @@
 {
- "key": "3f0b1ba2",
+ "key": "6e0231",
  "stars": 126,
- "contributions": 1366,
- "repos": 11,
+ "contributions": 1393,
+ "repos": 12,
  "followers": 9,
  "languages": [
   [
@@ -19,19 +19,19 @@
   ],
   [
    "JavaScript",
-   138077
+   146448
   ],
   [
    "HTML",
-   71056
+   72211
+  ],
+  [
+   "CSS",
+   26233
   ],
   [
    "SCSS",
    25164
-  ],
-  [
-   "CSS",
-   24540
   ]
  ],
  "days": [
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 31,
     "day": 29,
     "today": true
    },
@@ -208,6 +208,15 @@
    "topics": [
     "caelestia"
    ]
+  },
+  {
+   "name": "blood-racer",
+   "url": "https://github.com/LoserDenji/blood-racer",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
   },
   {
    "name": "aeri-mobile",
