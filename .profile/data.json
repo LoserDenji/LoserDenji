@@ -1,7 +1,7 @@
 {
- "key": "6e0231",
+ "key": "cfd6bc8e",
  "stars": 126,
- "contributions": 1393,
+ "contributions": 1406,
  "repos": 12,
  "followers": 9,
  "languages": [
@@ -19,7 +19,7 @@
   ],
   [
    "JavaScript",
-   146448
+   146101
   ],
   [
    "HTML",
@@ -123,17 +123,21 @@
    {
     "c": 31,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 13,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 53,
-  "longest": 53
+  "current": 54,
+  "longest": 54
  },
  "pins": [
   {
