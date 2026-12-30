@@ -1,7 +1,7 @@
 {
- "key": "c2b0e31c",
- "stars": 126,
- "contributions": 1407,
+ "key": "46e7b814",
+ "stars": 127,
+ "contributions": 1428,
  "repos": 12,
  "followers": 9,
  "languages": [
@@ -19,19 +19,19 @@
   ],
   [
    "JavaScript",
-   146101
+   146715
   ],
   [
    "HTML",
-   72211
-  ],
-  [
-   "CSS",
-   26233
+   116355
   ],
   [
    "SCSS",
    25164
+  ],
+  [
+   "CSS",
+   24540
   ]
  ],
  "days": [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 14,
+    "c": 35,
     "day": 30,
     "today": true
    },
@@ -145,7 +145,7 @@
    "url": "https://github.com/LoserDenji/Bitchord-Desktop-Revived",
    "text": "A fork of ytm-rs-https://github.com/grapedjuice/ytm-rs continuing with BitChord-PC-Continued-jackychan4891 adding support for windows, linux and mac os devices",
    "fork": false,
-   "stars": 125,
+   "stars": 126,
    "language": "Rust",
    "topics": [
     "bitchord",
@@ -187,7 +187,7 @@
    "url": "https://github.com/LoserDenji/Bitchord-Desktop-Revived",
    "text": "A fork of ytm-rs-https://github.com/grapedjuice/ytm-rs continuing with BitChord-PC-Continued-jackychan4891 adding support for windows, linux and mac os devices",
    "fork": false,
-   "stars": 125,
+   "stars": 126,
    "language": "Rust",
    "topics": [
     "bitchord",
@@ -214,12 +214,12 @@
    ]
   },
   {
-   "name": "blood-racer",
-   "url": "https://github.com/LoserDenji/blood-racer",
+   "name": "platformer-game",
+   "url": "https://github.com/LoserDenji/platformer-game",
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": "JavaScript",
+   "language": "HTML",
    "topics": []
   },
   {
