@@ -1,21 +1,21 @@
 {
- "key": "ee447dbb",
+ "key": "563bda74",
  "stars": 129,
- "contributions": 1464,
+ "contributions": 1502,
  "repos": 13,
  "followers": 9,
  "languages": [
   [
    "Rust",
-   8856795
+   8963585
   ],
   [
    "Fluent",
-   831154
+   831741
   ],
   [
    "TypeScript",
-   415813
+   510901
   ],
   [
    "JavaScript",
@@ -23,15 +23,15 @@
   ],
   [
    "HTML",
-   125710
+   135196
+  ],
+  [
+   "CSS",
+   51141
   ],
   [
    "SCSS",
    25164
-  ],
-  [
-   "CSS",
-   24540
   ]
  ],
  "days": [
@@ -126,12 +126,12 @@
     "today": false
    },
    {
-    "c": 40,
+    "c": 57,
     "day": 30,
     "today": false
    },
    {
-    "c": 21,
+    "c": 42,
     "day": 31,
     "today": true
    },
@@ -223,7 +223,7 @@
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "TypeScript",
    "topics": []
   },
   {
