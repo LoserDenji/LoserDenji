@@ -1,7 +1,7 @@
 {
- "key": "64377d33",
- "stars": 129,
- "contributions": 1507,
+ "key": "89559ff3",
+ "stars": 131,
+ "contributions": 1508,
  "repos": 13,
  "followers": 9,
  "languages": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 6,
     "day": 1,
     "today": true
    },
@@ -153,7 +153,7 @@
    "url": "https://github.com/LoserDenji/Bitchord-Desktop-Revived",
    "text": "A fork of ytm-rs-https://github.com/grapedjuice/ytm-rs continuing with BitChord-PC-Continued-jackychan4891 adding support for windows, linux and mac os devices",
    "fork": false,
-   "stars": 128,
+   "stars": 130,
    "language": "Rust",
    "topics": [
     "bitchord",
@@ -195,7 +195,7 @@
    "url": "https://github.com/LoserDenji/Bitchord-Desktop-Revived",
    "text": "A fork of ytm-rs-https://github.com/grapedjuice/ytm-rs continuing with BitChord-PC-Continued-jackychan4891 adding support for windows, linux and mac os devices",
    "fork": false,
-   "stars": 128,
+   "stars": 130,
    "language": "Rust",
    "topics": [
     "bitchord",
@@ -209,6 +209,24 @@
     "lyrics",
     "macos"
    ]
+  },
+  {
+   "name": "BitChord-PC",
+   "url": "https://github.com/LoserDenji/BitChord-PC",
+   "text": "BitChord for PC - A modern YouTube music client with clean aesthetics inspired from Apple Music",
+   "fork": true,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "BitChord",
+   "url": "https://github.com/LoserDenji/BitChord",
+   "text": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
   },
   {
    "name": "caelestia-wallpaper-refresh",
@@ -249,30 +267,12 @@
    "topics": []
   },
   {
-   "name": "BitChord-PC",
-   "url": "https://github.com/LoserDenji/BitChord-PC",
-   "text": "BitChord for PC - A modern YouTube music client with clean aesthetics inspired from Apple Music",
-   "fork": true,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
    "name": "ytm-rs",
    "url": "https://github.com/LoserDenji/ytm-rs",
    "text": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
    "fork": true,
    "stars": 0,
    "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "BitChord",
-   "url": "https://github.com/LoserDenji/BitChord",
-   "text": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
-   "fork": true,
-   "stars": 0,
-   "language": "Kotlin",
    "topics": []
   },
   {
