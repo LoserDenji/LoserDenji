@@ -1,21 +1,17 @@
 {
- "key": "89559ff3",
+ "key": "91c07c4f",
  "stars": 131,
- "contributions": 1508,
+ "contributions": 1533,
  "repos": 13,
  "followers": 9,
  "languages": [
   [
    "Rust",
-   8963585
-  ],
-  [
-   "Fluent",
-   831741
+   8962497
   ],
   [
    "TypeScript",
-   510901
+   537158
   ],
   [
    "JavaScript",
@@ -23,15 +19,19 @@
   ],
   [
    "HTML",
-   135196
+   135944
   ],
   [
    "CSS",
-   51141
+   53154
   ],
   [
    "SCSS",
    25164
+  ],
+  [
+   "Python",
+   19371
   ]
  ],
  "days": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 31,
     "day": 1,
     "today": true
    },
